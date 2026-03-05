@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="IdentityHub.Application/IdentityHub.Application.csproj" />
+  <Project Path="IdentityHub.Infrastructure/IdentityHub.Infrastructure.csproj" />
+  <Project Path="IdentityHub.API/IdentityHub.API.csproj" />
+</Solution>
